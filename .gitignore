@@ -1,0 +1,9 @@
+# Unused extracted PDF/image assets and temporary connection check
+assets/
+test_connection.php
+
+# OS / editor / logs
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
